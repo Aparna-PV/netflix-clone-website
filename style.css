@@ -268,7 +268,7 @@ input[type="checkbox"]{
   .accordion .content{
     font-size: 14px;
   }
-  accordian li label{
+  .accordion li label{
     padding: 10 px;
     font-size: 14px;
   }
@@ -276,6 +276,7 @@ input[type="checkbox"]{
     font-size: 22px;
   }
 }
+
 
 
 
